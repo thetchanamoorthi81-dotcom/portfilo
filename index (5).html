@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thetchina Moorthi A — CSE (Cybersecurity) student and frontend developer. Come see what I've built.">
+  <meta name="theme-color" content="#faf5ee">
+  <title>Thetchina Moorthi | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Thetchina<span class="dot-accent">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#learning">Learning</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <button id="themeToggle" class="theme-btn" aria-label="Switch to dark mode"><i class="bi bi-moon-stars"></i></button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center gx-3 gx-lg-5 gy-5">
+        <div class="col-lg-7 order-2 order-lg-1">
+          <p class="hand wave">Hi there <span class="wave-emoji" aria-hidden="true">👋</span></p>
+          <h1 class="hero-title">I'm Thetchina,<br>and I like building things for the web.</h1>
+          <p class="hero-lead">
+            I'm a final-stretch Computer Science student (Cybersecurity) from Tamil Nadu.
+            I turn ideas into clean, responsive websites, and I'm always curious how to make them safer too.
+          </p>
+          <p class="status"><span class="pulse"></span> Open to internships &amp; entry-level roles</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#work" class="btn btn-ink">See what I've built</a>
+            <a href="#contact" class="btn btn-line">Say hello</a>
+          </div>
+          <div class="socials mt-4">
+            <a href="https://linkedin.com/in/thechina-moorthi" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:thechanamoorthi81@gmail.com" aria-label="Email me"><i class="bi bi-envelope-fill"></i></a>
+            <a href="tel:+918220739324" aria-label="Call me"><i class="bi bi-telephone-fill"></i></a>
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 order-1 order-lg-2">
+          <div class="portrait">
+            <!-- Swap the initials for your photo: <img src="photo.jpg" alt="Thetchina Moorthi smiling"> -->
+            <div class="portrait-inner" aria-hidden="true">TM</div>
+            <span class="sticker s1 hand">CSE · 2027</span>
+            <span class="sticker s2 hand">coffee + code ☕</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row gx-3 gx-lg-5 gy-5 align-items-start">
+        <div class="col-lg-6 reveal">
+          <p class="kicker">A little about me</p>
+          <h2 class="section-title">Not just a résumé</h2>
+          <p>
+            I study Computer Science Engineering with a focus on Cybersecurity at
+            Dhanalakshmi Srinivasan Engineering College, and I'll graduate in 2027.
+            Somewhere between lectures and late-night debugging, I fell in love with
+            frontend work. Seeing a page you wrote come alive on a phone is a great feeling.
+          </p>
+          <p>
+            Off the screen you'll find me on the hockey field or at a kabaddi match. Team sports taught me
+            more about communication, discipline and trusting your teammates than any textbook did,
+            and I bring that same energy to project work. I also hit the gym daily and read whenever I can.
+          </p>
+          <ul class="facts">
+            <li><i class="bi bi-geo-alt"></i> Tamil Nadu, India</li>
+            <li><i class="bi bi-translate"></i> English &amp; Tamil</li>
+            <li><i class="bi bi-trophy"></i> Hockey &amp; Kabaddi</li>
+            <li><i class="bi bi-book"></i> Always reading something</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-6 reveal">
+          <div class="paper">
+            <h3 class="h5"><i class="bi bi-mortarboard"></i> Where I study</h3>
+            <div class="edu">
+              <h4>B.E. Computer Science Engineering (Cybersecurity)</h4>
+              <p class="muted">Dhanalakshmi Srinivasan Engineering College, Perambalur</p>
+              <p class="small mb-0">2023 – 2027 &nbsp;·&nbsp; CGPA 7.9</p>
+              <p class="small muted mb-0">Web development, cybersecurity, database management</p>
+            </div>
+            <div class="edu">
+              <h4>Higher Secondary (HSC) / SSLC</h4>
+              <p class="muted mb-0">Veeramamunivar RC HR SEC School, Tenkasi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section tint">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="kicker">My toolbox</p>
+        <h2 class="section-title">What I work with</h2>
+      </div>
+      <div class="row g-4 mt-1">
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="card-warm h-100">
+            <i class="bi bi-window-stack icon"></i>
+            <h3>Building the web</h3>
+            <p class="muted">The stuff I reach for most, from structure to style to behaviour.</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Flexbox</span><span>Grid</span></div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="card-warm h-100">
+            <i class="bi bi-braces icon"></i>
+            <h3>Languages</h3>
+            <p class="muted">What I use for problem solving and my coursework.</p>
+            <div class="chips"><span>Java</span><span>Python</span></div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4 reveal">
+          <div class="card-warm h-100">
+            <i class="bi bi-tools icon"></i>
+            <h3>Data &amp; tools</h3>
+            <p class="muted">Where data lives, and where I write and ship code.</p>
+            <div class="chips"><span>MySQL</span><span>VS Code</span><span>Git / GitHub</span><span>Claude AI</span><span>Antigravity</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="kicker">Things I've made</p>
+        <h2 class="section-title">Projects &amp; experience</h2>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-12 col-lg-6 reveal">
+          <article class="card-warm project h-100">
+            <span class="tag">Academic project</span>
+            <h3>Smart Industries Monitor App</h3>
+            <p>
+              A web app that helps people track, monitor and manage industrial data in one place.
+              I built the responsive interfaces so it works on any device, connected a
+              MySQL database to store everything safely, and put together a simple dashboard
+              so the numbers are easy to read.
+            </p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span></div>
+            <!-- When it's online: <a href="#" class="link-arrow mt-3 d-inline-block">View on GitHub <i class="bi bi-arrow-right"></i></a> -->
+          </article>
+        </div>
+
+        <div class="col-12 col-lg-6 reveal">
+          <article class="card-warm project h-100">
+            <span class="tag tag-2">Internship · April 2026</span>
+            <h3>Frontend Developer Intern, Code Alpha</h3>
+            <p>
+              My first taste of real project work. I made responsive pages that feel smooth on every device and
+              built an e-commerce site with product listings, a shopping cart and a secure
+              login. I used Flexbox and Grid to keep the layouts clean and friendly.
+            </p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flexbox</span><span>Grid</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARNING -->
+  <section id="learning" class="section tint">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="kicker">Always learning</p>
+        <h2 class="section-title">Certificates &amp; workshops</h2>
+        <p class="muted mx-auto narrow">I try to say yes to anything that makes me better at what I do. Here's what I've picked up so far.</p>
+      </div>
+
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-9">
+          <ol class="journey">
+            <li class="reveal"><span class="when">May 2026</span><div><h3>CodeAlpha Verified Skill Certificate: Web Development</h3><p>Passed a skill assessment that tested practical web development knowledge.</p></div></li>
+            <li class="reveal"><span class="when">Apr 2026</span><div><h3>AI for Developer Workshop · HCL GUVI</h3><p>Using AI to code faster, debug smarter and automate workflows.</p></div></li>
+            <li class="reveal"><span class="when">Mar 2026</span><div><h3>Process Mining Rising Star (Automation) · Celonis Academy</h3><p>Process mining foundations and building automated workflows with Action Flows.</p></div></li>
+            <li class="reveal"><span class="when">Mar 2026</span><div><h3>Ignite Bootcamp · Wadhwani Foundation</h3><p>Ten hours on ideation, prototyping, business models and financial planning.</p></div></li>
+            <li class="reveal"><span class="when">Aug 2024</span><div><h3>Website Development Workshop · Top Engineers &amp; IIT Madras</h3><p>A hands-on technical workshop at IIT Madras Research Park.</p></div></li>
+            <li class="reveal"><span class="when">Nov 2023</span><div><h3>AI Revolution in Cyber Security Summit '23</h3><p>A national summit by the National Cyber Security Research Council, held at my own college.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="kicker">Let's talk</p>
+        <h2 class="section-title">Got an opportunity or just want to chat?</h2>
+        <p class="muted mx-auto narrow">I read every message and I'll get back to you as soon as I can.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center mt-2">
+        <div class="col-12 col-lg-5 reveal">
+          <div class="paper h-100">
+            <h3 class="h5 mb-4">Reach me directly</h3>
+            <a class="contact-row" href="mailto:thechanamoorthi81@gmail.com"><i class="bi bi-envelope-fill"></i><span>thechanamoorthi81@gmail.com</span></a>
+            <a class="contact-row" href="tel:+918220739324"><i class="bi bi-telephone-fill"></i><span>8220739324</span></a>
+            <a class="contact-row" href="https://linkedin.com/in/thechina-moorthi" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i><span>linkedin.com/in/thechina-moorthi</span></a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 reveal">
+          <form id="contactForm" class="paper needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your name</label>
+              <input type="text" class="form-control" id="name" autocomplete="name" required>
+              <div class="invalid-feedback">I'd love to know who I'm talking to.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Your email</label>
+              <input type="email" class="form-control" id="email" autocomplete="email" required>
+              <div class="invalid-feedback">Please enter a valid email so I can reply.</div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" required></textarea>
+              <div class="invalid-feedback">Say a few words, anything works.</div>
+            </div>
+            <button type="submit" class="btn btn-ink w-100">Send message <i class="bi bi-send ms-1"></i></button>
+            <p class="small muted mt-3 mb-0 text-center">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container text-center">
+      <p class="hand mb-1">Thanks for stopping by!</p>
+      <p class="small mb-0">&copy; <span id="year">2026</span> Thetchina Moorthi A</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
